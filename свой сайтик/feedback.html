@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обращения — Кожевникова Юлия Алексеевна</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="header-title">
+                <h1>Кожевникова Юлия Алексеевна</h1>
+                <p>Форма для вопросов по проектам, учёбе и сотрудничеству</p>
+            </div>
+            <div class="header-badge">Обращения</div>
+        </div>
+
+        <div class="nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="resume.html" class="nav-link">Резюме</a>
+            <a href="hobby.html" class="nav-link">Хобби</a>
+            <a href="gallery.html" class="nav-link">Галерея</a>
+            <a href="feedback.html" class="nav-link active">Обращения</a>
+            <a href="contacts.html" class="nav-link">Контакты</a>
+        </div>
+
+        <div class="content">
+            <div class="grid-2 anim-block">
+                <div class="card">
+                    <h2>Оставить обращение</h2>
+                    <form name="feedbackForm" onsubmit="return handleFeedbackSubmit(event)">
+                        <div class="form-group">
+                            <label>Ваше имя *</label>
+                            <input type="text" name="userName" placeholder="Введите ваше имя">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Электронный адрес (E-mail) *</label>
+                            <input type="text" name="userEmail" placeholder="example@mail.ru">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Тема обращения</label>
+                            <select name="topic">
+                                <option value="BIM и CAD проектирование">BIM и CAD проектирование</option>
+                                <option value="Эргономика и дизайн интерьера">Эргономика и дизайн интерьера</option>
+                                <option value="Учёба в Волгатехе">Учёба в Волгатехе</option>
+                                <option value="Другой вопрос">Другой вопрос</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Текст обращения (минимум 10 символов) *</label>
+                            <textarea name="message" rows="4" placeholder="Напишите ваше сообщение..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Отправить и сохранить в файл</button>
+                        <button type="reset" class="btn btn-secondary">Очистить</button>
+                    </form>
+                </div>
+
+                <div class="card-slate">
+                    <h2>Журнал сохранённых обращений</h2>
+                    <p style="font-size: 13px;">При отправке формы данные проходят проверку, отображаются здесь и сохраняются в текстовый файл <strong>appeals.txt</strong>:</p>
+                    <div id="saved-appeals-box" style="background: #fff; padding: 14px; border-radius: 8px; border: 1px solid #CCB9C2; max-height: 300px; overflow-y: auto;"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Кожевникова Юлия Алексеевна • Йошкар-Ола • Последнее обновление: <script>document.write(document.lastModified);</script>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерея — Кожевникова Юлия Алексеевна</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <div class="header-title">
+                <h1>Кожевникова Юлия Алексеевна</h1>
+                <p>Интерактивное слайд-шоу проектов и моментов из жизни</p>
+            </div>
+            <div class="header-badge">Фотогалерея</div>
+        </div>
+
+        <div class="nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="resume.html" class="nav-link">Резюме</a>
+            <a href="hobby.html" class="nav-link">Хобби</a>
+            <a href="gallery.html" class="nav-link active">Галерея</a>
+            <a href="feedback.html" class="nav-link">Обращения</a>
+            <a href="contacts.html" class="nav-link">Контакты</a>
+        </div>
+
+        <div class="content">
+            <div class="anim-block">
+                <h2>Слайд-шоу</h2>
+                <p>Листайте слайды вручную или используйте автоматическую смену кадров каждые 4 секунды.</p>
+
+                <div class="slideshow-box">
+                    <div class="slide-frame">
+                        <img id="slide-img" src="slide1.jpg" alt="Слайд">
+                        <div id="slide-fallback" style="display:none; padding: 20px; font-weight: 600;"></div>
+                    </div>
+
+                    <div id="slide-caption" class="slide-caption">1 / 5</div>
+
+                    <div class="slide-controls">
+                        <button class="btn btn-secondary" onclick="changeSlide(-1)">← Назад</button>
+                        <button class="btn" onclick="toggleAutoSlide(this)">Пауза</button>
+                        <button class="btn btn-secondary" onclick="changeSlide(1)">Вперёд →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            © 2026 Кожевникова Юлия Алексеевна • Йошкар-Ола • Последнее обновление: <script>document.write(document.lastModified);</script>
+        </div>
+    </div>
+</body>
+</html>
